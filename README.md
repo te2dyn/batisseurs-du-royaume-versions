@@ -1,55 +1,94 @@
-# 🏰 Bâtisseurs du Royaume
+<p align="center">
+  <img src="images/logo.png" alt="Bâtisseurs du Royaume" width="620">
+</p>
 
-**Un jeu de gestion et de stratégie médiéval pour Windows, en français.**
-Fondez un village, nourrissez et protégez votre peuple au fil des saisons, faites-le grandir de la clairière à la cité fortifiée, et défendez-le face aux bandits, aux loups et aux royaumes rivaux.
+<p align="center">
+  <b>Un jeu de gestion et de stratégie médiéval pour Windows, en français.</b><br>
+  Fondez un village, nourrissez et protégez votre peuple au fil des saisons,<br>
+  faites-le grandir de la clairière à la cité fortifiée, et servez votre roi.
+</p>
+
+<h3 align="center">
+  <a href="https://github.com/te2dyn/batisseurs-du-royaume-versions/releases/latest">⬇️ Télécharger la dernière version</a>
+</h3>
+
+<p align="center">
+  Gratuit · Windows 10 et 11 · Sans connexion internet · Mises à jour en un clic depuis le jeu
+</p>
+
+![Un village de l'âge du Bourg](images/village.jpg)
+
+> 🆕 **Version 0.9.3** : missions du roi et titres de noblesse, 8 mondes différents, port et bateaux de pêche, routes, bilan de fin d'année, nouvelle interface en bois et en fer. [Toutes les nouveautés](https://github.com/te2dyn/batisseurs-du-royaume-versions/releases/latest)
+
+---
+
+## 🌾 Le jeu en quelques mots
 
 Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les saisons, les familles) et *Age of Empires* (les âges, l'armée, les royaumes ennemis).
 
-> 🆕 **Version 0.9.1** : tous les graphismes ont été refaits (villageois animés, bâtiments, nature qui change avec les saisons…), villageois inactifs, démolition, barres de vie des bâtiments. [Voir les nouveautés](https://github.com/te2dyn/batisseurs-du-royaume-versions/releases/latest).
-
-### [⬇️ Télécharger la dernière version](https://github.com/te2dyn/batisseurs-du-royaume-versions/releases/latest)
-
-![Écran d'accueil](images/accueil.jpg)
+- **Un village vivant** : chaque habitant a un métier, mange, a froid, tombe malade, vieillit et fonde une famille.
+- **Quatre saisons** : on sème au printemps, on récolte à l'automne, on survit à l'hiver.
+- **Quatre âges** à traverser et **33 technologies** à découvrir.
+- **La guerre** : bandits, loups, royaumes rivaux… et vos soldats, tours et murailles pour vous défendre.
+- **Le roi** vous confie des missions : réussissez-les pour devenir Baron, Comte, puis Duc.
 
 ---
 
 ## 📸 Aperçu
 
-![Un village qui grandit](images/village.jpg)
-
-![Le même village en hiver](images/hiver.jpg)
-
 ![Les villageois au travail](images/villageois.jpg)
+<p align="center"><i>Chaque métier a son personnage, animé quand il marche et quand il travaille.</i></p>
 
-| Construire | Métiers |
+![Le village en hiver](images/hiver.jpg)
+<p align="center"><i>L'hiver : la neige recouvre tout, les champs dorment, les cheminées fument.</i></p>
+
+![Le port et les bateaux de pêche](images/port.jpg)
+<p align="center"><i>Les bateaux de pêche partent du port vers les bancs de poissons.</i></p>
+
+| Les missions du roi | Le bilan de l'année |
 |:---:|:---:|
+| ![Un messager du roi](images/mission.jpg) | ![Bilan de l'année](images/bilan.jpg) |
+| **Construire** | **Les métiers** |
 | ![Panneau Construire](images/construire.jpg) | ![Tableau des métiers](images/metiers.jpg) |
+
+### 🗺️ Huit mondes à découvrir
+
+| 🌾 Plaines | 🌲 Grande forêt | 💧 Pays des lacs | 🌊 Grand fleuve |
+|:---:|:---:|:---:|:---:|
+| ![Plaines](images/monde_plaines.jpg) | ![Grande forêt](images/monde_foret.jpg) | ![Pays des lacs](images/monde_lacs.jpg) | ![Grand fleuve](images/monde_fleuve.jpg) |
+| **❄️ Grand Nord** | **⛰️ Montagnes** | **🏜️ Terres arides** | **🐸 Marais** |
+| ![Grand Nord](images/monde_nord.jpg) | ![Montagnes](images/monde_montagnes.jpg) | ![Terres arides](images/monde_arides.jpg) | ![Marais](images/monde_marais.jpg) |
 
 ---
 
-## 🌾 Le jeu
+## 🏰 Tout ce qu'on peut faire
 
 ### Un village vivant
-- **Des graphismes originaux en pixel art** : chaque métier a son personnage, animé quand il marche et quand il travaille (le bûcheron coupe, le mineur pioche, le pêcheur lance sa ligne…).
-- **18 métiers** : bûcheron, cueilleur, chasseur, pêcheur, fermier, boulanger, brasseur, berger, carrier, mineur, guérisseur, bâtisseur…
-- **34 bâtiments**, chacun avec son allure, qui change à chaque âge. Les chantiers montent avec leurs échafaudages ; un bâtiment détruit laisse des ruines.
-- Un bouton **💤 villageois inactifs** retrouve ceux qui n'ont rien à faire. On peut **démolir** un bâtiment (la moitié du coût est rendue) ou **annuler** un chantier.
-- Les villageois **mangent, ont froid, tombent malades, vieillissent** et fondent des familles : les enfants deviennent adultes au bout d'un an.
+- **18 métiers** : bûcheron, cueilleur, chasseur, pêcheur, fermier, boulanger, brasseur, berger, fendeur, carrier, mineur, guérisseur, bâtisseur…
+- **37 bâtiments**, chacun avec son allure, qui change à chaque âge. Les chantiers montent avec leurs échafaudages ; un bâtiment détruit laisse des ruines.
+- **Routes** en terre et en pavés : on y marche plus vite.
+- **Port et bateaux de pêche** : les bateaux pêchent sur les bancs de poissons des lacs et de la rivière, puis rapportent leur pêche au port.
 - **Le bonheur** dépend de la variété des repas, du logement, de la taverne, de la chapelle, des impôts… Un peuple malheureux fait grève ou s'en va.
+- Un bouton **💤 villageois inactifs** retrouve ceux qui n'ont rien à faire. On peut **démolir** un bâtiment ou **annuler** un chantier.
+- Un **bilan** à la fin de chaque année : naissances, morts, récoltes, comparés à l'année d'avant.
 
-### Les saisons
-- **Printemps, été, automne, hiver**, chacune avec ses couleurs, sa météo (pluie, orage, brouillard, neige) et ses règles. Les feuillus roussissent en automne, la neige recouvre tout l'hiver et les lacs gèlent.
-- On sème au printemps, on récolte à l'automne. L'hiver, les maisons brûlent des bûches et les loups rôdent.
+### Les saisons et les mondes
+- **Printemps, été, automne, hiver**, chacun avec ses couleurs, sa météo (pluie, orage, brouillard, neige) et ses règles. L'hiver, les lacs gèlent, les maisons brûlent des bûches et les loups rôdent.
+- **8 mondes** : Plaines, Grande forêt, Pays des lacs, Grand fleuve, Grand Nord, Montagnes (falaises et cols), Terres arides (sable, acacias, cactus) et Marais (mares, saules, roseaux).
+
+### Les missions du roi
+- Un **messager** propose régulièrement deux missions, une facile et une difficile : livrer des ressources, bâtir, faire grandir le village, chasser les loups, repousser une attaque, signer la paix, retrouver un éclaireur perdu, protéger un noble…
+- Chaque réussite apporte une **récompense** (or, villageois, soldats, technologie…) et la **faveur du roi**.
+- Les **titres** de Baron, Comte et Duc donnent des bonus pour toute la partie. Devenir Duc peut même être votre condition de victoire.
 
 ### Les âges et le progrès
-- **4 âges** à traverser, de la clairière au royaume.
-- **33 technologies** : agriculture, artisanat, armée, défense…
+- **4 âges**, de la clairière au royaume, et **33 technologies** : agriculture, artisanat, armée, défense…
 - **Marché** pour acheter et vendre, **impôts** à régler (un clic sur l'or).
 
 ### La guerre
-- **15 sortes de soldats** : lanciers, archers, cavaliers, machines de siège…
-- **Tours, murailles, portes** et alarme pour abriter les villageois. Une barre de vie apparaît sur les bâtiments attaqués ; les bâtisseurs viennent les réparer.
-- **Repaires de bandits**, meutes de loups en hiver, **royaumes rivaux** qui grandissent et envoient leurs armées.
+- **15 sortes de soldats** : miliciens, lanciers, archers, cavaliers, chevaliers, machines de siège…
+- **Tours, murailles, palissades et portes**, alarme pour abriter les villageois, bâtiments qui brûlent et qu'il faut réparer.
+- **Repaires de bandits**, meutes de loups l'hiver, **royaumes rivaux** qui grandissent et envoient leurs armées.
 
 ### Diplomatie et imprévus
 - Cadeaux, tributs, trêves, échanges, **alliances**… ou guerre ouverte avec les royaumes voisins.
@@ -57,9 +96,8 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 - Une **chronique** raconte l'histoire de votre village.
 
 ### Une partie à votre façon
-- **Modes** : Survie, Bataille ou mixte.
-- **Population** : naissances (familles) ou formation au centre-ville.
-- Nombre de rivaux, difficulté, taille de la carte, ressources de départ, conditions de victoire (conquête, merveille, 100 habitants, 5 hivers…).
+- **Modes** : Survie, Bataille ou mixte ; population par **naissances** ou par **formation** au centre-ville.
+- Monde, nombre de rivaux, difficulté, taille de la carte, ressources de départ, missions du roi, conditions de victoire (conquête, merveille, 100 habitants, 5 hivers, devenir Duc…).
 - **Sauvegardes** : 5 emplacements plus une sauvegarde automatique à chaque saison.
 
 ---
@@ -75,9 +113,11 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 
 ## 🔄 Mises à jour
 
-Dans le menu du jeu, cliquez sur **« 🔄 Rechercher une mise à jour »**. Si une nouvelle version existe, le jeu montre ses nouveautés et propose de l'installer en un clic. **Vos sauvegardes sont gardées.**
+Dans le menu du jeu, cliquez sur **« Rechercher une mise à jour »**. Si une nouvelle version existe, le jeu montre ses nouveautés et propose de l'installer en un clic. **Vos sauvegardes sont gardées.**
 
 Le jeu ne se connecte à internet **que** lorsque vous cliquez sur ce bouton.
+
+![Écran d'accueil](images/accueil.jpg)
 
 ## 🎮 Commandes
 
@@ -86,7 +126,7 @@ Le jeu ne se connecte à internet **que** lorsque vous cliquez sur ce bouton.
 | Choisir une unité / un bâtiment | Clic gauche |
 | Choisir plusieurs unités | Glisser un rectangle, ou Maj + clic |
 | Toutes les unités du même métier à l'écran | Double-clic |
-| Aller, récolter, construire, attaquer | Clic droit |
+| Aller, récolter, construire, pêcher, attaquer | Clic droit |
 | Marche d'attaque (soldats) | Maj + clic droit |
 | Déplacer la vue | ZQSD ou flèches, souris au bord de l'écran, clic molette + glisser, mini-carte |
 | Zoomer | Molette |
@@ -100,7 +140,7 @@ Le jeu ne se connecte à internet **que** lorsque vous cliquez sur ce bouton.
 | Plein écran | F11 |
 | Code secret | Entrée |
 
-Astuces : un clic sur 👥 dans la barre du haut ouvre le tableau des métiers ; un clic sur 🪙 règle les impôts ; l'éclaireur peut explorer la carte tout seul. Les boutons en haut à droite (🤝 🔔 📜 ⚙️) donnent leur nom au survol de la souris.
+**Astuces** : un clic sur 👥 dans la barre du haut ouvre le tableau des métiers ; un clic sur l'or règle les impôts ; l'éclaireur peut explorer la carte tout seul ; un clic droit d'un bateau sur un banc de poissons l'y envoie pêcher. Les boutons en haut à droite donnent leur nom au survol de la souris.
 
 ## 📁 Où sont mes sauvegardes ?
 
