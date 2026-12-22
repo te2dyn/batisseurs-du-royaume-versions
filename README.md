@@ -18,7 +18,7 @@
 
 ![Un village de l'âge du Bourg](images/village.jpg)
 
-> 🆕 **Version 0.9.3** : missions du roi et titres de noblesse, 8 mondes différents, port et bateaux de pêche, routes, bilan de fin d'année, nouvelle interface en bois et en fer. [Toutes les nouveautés](https://github.com/te2dyn/batisseurs-du-royaume-versions/releases/latest)
+> 🆕 **Version 0.9.5** : nouvelle barre du bas, monde « Côte maritime », navires de transport et de guerre, moines, château et Templiers, tours garnies d'archers. [Toutes les nouveautés](https://github.com/te2dyn/batisseurs-du-royaume-versions/releases/latest)
 
 ---
 
@@ -28,8 +28,8 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 
 - **Un village vivant** : chaque habitant a un métier, mange, a froid, tombe malade, vieillit et fonde une famille.
 - **Quatre saisons** : on sème au printemps, on récolte à l'automne, on survit à l'hiver.
-- **Quatre âges** à traverser et **33 technologies** à découvrir.
-- **La guerre** : bandits, loups, royaumes rivaux… et vos soldats, tours et murailles pour vous défendre.
+- **Quatre âges** à traverser et **35 technologies** à découvrir.
+- **La guerre**, sur terre et sur mer : bandits, loups, royaumes rivaux… et vos soldats, navires, tours et murailles pour vous défendre.
 - **Le roi** vous confie des missions : réussissez-les pour devenir Baron, Comte, puis Duc.
 
 ---
@@ -45,13 +45,18 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 ![Le port et les bateaux de pêche](images/port.jpg)
 <p align="center"><i>Les bateaux de pêche partent du port vers les bancs de poissons.</i></p>
 
+![Les navires de transport et de guerre au port](images/navires.jpg)
+<p align="center"><i>Au port, on construit aussi des navires de transport et de guerre. En bas, la nouvelle barre : commandes, fiche et mini-carte.</i></p>
+
 | Les missions du roi | Le bilan de l'année |
 |:---:|:---:|
 | ![Un messager du roi](images/mission.jpg) | ![Bilan de l'année](images/bilan.jpg) |
 | **Construire** | **Les métiers** |
 | ![Panneau Construire](images/construire.jpg) | ![Tableau des métiers](images/metiers.jpg) |
+| **Le château et ses soldats** | **Une tour garnie d'archers** |
+| ![Le château](images/chateau.jpg) | ![Tour garnie](images/tours.jpg) |
 
-### 🗺️ Huit mondes à découvrir
+### 🗺️ Neuf mondes à découvrir
 
 | 🌾 Plaines | 🌲 Grande forêt | 💧 Pays des lacs | 🌊 Grand fleuve |
 |:---:|:---:|:---:|:---:|
@@ -59,13 +64,17 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 | **❄️ Grand Nord** | **⛰️ Montagnes** | **🏜️ Terres arides** | **🐸 Marais** |
 | ![Grand Nord](images/monde_nord.jpg) | ![Montagnes](images/monde_montagnes.jpg) | ![Terres arides](images/monde_arides.jpg) | ![Marais](images/monde_marais.jpg) |
 
+| ⚓ Côte maritime |
+|:---:|
+| ![Côte maritime](images/monde_cote.jpg) |
+
 ---
 
 ## 🏰 Tout ce qu'on peut faire
 
 ### Un village vivant
 - **18 métiers** : bûcheron, cueilleur, chasseur, pêcheur, fermier, boulanger, brasseur, berger, fendeur, carrier, mineur, guérisseur, bâtisseur…
-- **37 bâtiments**, chacun avec son allure, qui change à chaque âge. Les chantiers montent avec leurs échafaudages ; un bâtiment détruit laisse des ruines.
+- **38 bâtiments**, chacun avec son allure, qui change à chaque âge. Les chantiers montent avec leurs échafaudages ; un bâtiment détruit laisse des ruines.
 - **Routes** en terre et en pavés : on y marche plus vite.
 - **Port et bateaux de pêche** : les bateaux pêchent sur les bancs de poissons des lacs et de la rivière, puis rapportent leur pêche au port.
 - **Le bonheur** dépend de la variété des repas, du logement, de la taverne, de la chapelle, des impôts… Un peuple malheureux fait grève ou s'en va.
@@ -74,7 +83,7 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 
 ### Les saisons et les mondes
 - **Printemps, été, automne, hiver**, chacun avec ses couleurs, sa météo (pluie, orage, brouillard, neige) et ses règles. L'hiver, les lacs gèlent, les maisons brûlent des bûches et les loups rôdent.
-- **8 mondes** : Plaines, Grande forêt, Pays des lacs, Grand fleuve, Grand Nord, Montagnes (falaises et cols), Terres arides (sable, acacias, cactus) et Marais (mares, saules, roseaux).
+- **9 mondes** : Plaines, Grande forêt, Pays des lacs, Grand fleuve, Grand Nord, Montagnes (falaises et cols), Terres arides (sable, acacias, cactus), Marais (mares, saules, roseaux) et Côte maritime (une grande mer, des îles, et le rival sur l'autre rive).
 
 ### Les missions du roi
 - Un **messager** propose régulièrement deux missions, une facile et une difficile : livrer des ressources, bâtir, faire grandir le village, chasser les loups, repousser une attaque, signer la paix, retrouver un éclaireur perdu, protéger un noble…
@@ -82,13 +91,21 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 - Les **titres** de Baron, Comte et Duc donnent des bonus pour toute la partie. Devenir Duc peut même être votre condition de victoire.
 
 ### Les âges et le progrès
-- **4 âges**, de la clairière au royaume, et **33 technologies** : agriculture, artisanat, armée, défense…
+- **4 âges**, de la clairière au royaume, et **35 technologies** : agriculture, artisanat, armée, défense…
 - **Marché** pour acheter et vendre, **impôts** à régler (un clic sur l'or).
 
 ### La guerre
-- **15 sortes de soldats** : miliciens, lanciers, archers, cavaliers, chevaliers, machines de siège…
+- **17 sortes d'unités à former** : miliciens, lanciers, archers, cavaliers, chevaliers, machines de siège…
+- **Moines** : ils soignent vos soldats et convertissent les ennemis.
+- **Château** (dernier âge) : très solide, il tire et forme le **Templier**, chevalier-moine à cheval qui soigne les soldats autour de lui.
+- **Tours garnies** : jusqu'à 5 archers s'abritent dans chaque tour, qui tire une flèche de plus par archer.
 - **Tours, murailles, palissades et portes**, alarme pour abriter les villageois, bâtiments qui brûlent et qu'il faut réparer.
 - **Repaires de bandits**, meutes de loups l'hiver, **royaumes rivaux** qui grandissent et envoient leurs armées.
+
+### La mer et les navires
+- **Navire de transport** : faites monter jusqu'à 8 unités, traversez et débarquez sur une autre côte.
+- **Navire de guerre** : il tire sur les navires et les soldats ennemis. Un navire coulé emporte ses passagers.
+- Sur la **Côte maritime**, le royaume rival attaque lui aussi par la mer, avec une flotte escortée.
 
 ### Diplomatie et imprévus
 - Cadeaux, tributs, trêves, échanges, **alliances**… ou guerre ouverte avec les royaumes voisins.
@@ -126,7 +143,8 @@ Le jeu ne se connecte à internet **que** lorsque vous cliquez sur ce bouton.
 | Choisir une unité / un bâtiment | Clic gauche |
 | Choisir plusieurs unités | Glisser un rectangle, ou Maj + clic |
 | Toutes les unités du même métier à l'écran | Double-clic |
-| Aller, récolter, construire, pêcher, attaquer | Clic droit |
+| Aller, récolter, construire, pêcher, attaquer, embarquer, débarquer | Clic droit |
+| Dans un groupe : ne garder qu'une sorte / la retirer | Clic / Maj + clic sur cette sorte dans la fiche |
 | Marche d'attaque (soldats) | Maj + clic droit |
 | Déplacer la vue | ZQSD ou flèches, souris au bord de l'écran, clic molette + glisser, mini-carte |
 | Zoomer | Molette |
@@ -140,7 +158,7 @@ Le jeu ne se connecte à internet **que** lorsque vous cliquez sur ce bouton.
 | Plein écran | F11 |
 | Code secret | Entrée |
 
-**Astuces** : un clic sur 👥 dans la barre du haut ouvre le tableau des métiers ; un clic sur l'or règle les impôts ; l'éclaireur peut explorer la carte tout seul ; un clic droit d'un bateau sur un banc de poissons l'y envoie pêcher. Les boutons en haut à droite donnent leur nom au survol de la souris.
+**Astuces** : un clic sur 👥 dans la barre du haut ouvre le tableau des métiers ; un clic sur l'or règle les impôts ; l'éclaireur peut explorer la carte tout seul ; un clic droit d'un bateau sur un banc de poissons l'y envoie pêcher ; un clic droit sur une tour avec des archers les y fait entrer (technologie « Tours garnies »). Les boutons en haut à droite donnent leur nom au survol de la souris.
 
 ## 📁 Où sont mes sauvegardes ?
 
