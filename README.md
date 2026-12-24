@@ -18,7 +18,7 @@
 
 ![Un village de l'âge du Bourg](images/village.jpg)
 
-> 🆕 **Version 0.9.6** : les rois parlent (portraits animés et voix), diplomatie bien plus riche, caravanes, adversaire plus juste, glacière et glacier. [Toutes les nouveautés](https://github.com/te2dyn/batisseurs-du-royaume-versions/releases/latest)
+> 🆕 **Version 0.9.6** : les rois parlent (portraits animés et voix), diplomatie bien plus riche, caravanes, adversaire plus juste, glacière et glacier. [Toutes les nouveautés](NOUVEAUTES.md)
 
 ---
 
