@@ -18,7 +18,7 @@
 
 ![Un village de l'âge du Bourg](images/village.jpg)
 
-> 🆕 **Version 0.9.5** : nouvelle barre du bas, monde « Côte maritime », navires de transport et de guerre, moines, château et Templiers, tours garnies d'archers. [Toutes les nouveautés](https://github.com/te2dyn/batisseurs-du-royaume-versions/releases/latest)
+> 🆕 **Version 0.9.6** : les rois parlent (portraits animés et voix), diplomatie bien plus riche, caravanes, adversaire plus juste, glacière et glacier. [Toutes les nouveautés](https://github.com/te2dyn/batisseurs-du-royaume-versions/releases/latest)
 
 ---
 
@@ -48,6 +48,9 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 ![Les navires de transport et de guerre au port](images/navires.jpg)
 <p align="center"><i>Au port, on construit aussi des navires de transport et de guerre. En bas, la nouvelle barre : commandes, fiche et mini-carte.</i></p>
 
+![La fenêtre Diplomatie](images/diplomatie.jpg)
+<p align="center"><i>Trois voisins, trois caractères : le guerrier, le marchand et la prudente. Ils parlent, négocient et se souviennent.</i></p>
+
 | Les missions du roi | Le bilan de l'année |
 |:---:|:---:|
 | ![Un messager du roi](images/mission.jpg) | ![Bilan de l'année](images/bilan.jpg) |
@@ -73,10 +76,11 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 ## 🏰 Tout ce qu'on peut faire
 
 ### Un village vivant
-- **18 métiers** : bûcheron, cueilleur, chasseur, pêcheur, fermier, boulanger, brasseur, berger, fendeur, carrier, mineur, guérisseur, bâtisseur…
-- **38 bâtiments**, chacun avec son allure, qui change à chaque âge. Les chantiers montent avec leurs échafaudages ; un bâtiment détruit laisse des ruines.
+- **19 métiers** : bûcheron, cueilleur, chasseur, pêcheur, fermier, boulanger, brasseur, berger, fendeur, carrier, mineur, guérisseur, bâtisseur…
+- **40 bâtiments**, chacun avec son allure, qui change à chaque âge. Les chantiers montent avec leurs échafaudages ; un bâtiment détruit laisse des ruines.
 - **Routes** en terre et en pavés : on y marche plus vite.
 - **Port et bateaux de pêche** : les bateaux pêchent sur les bancs de poissons des lacs et de la rivière, puis rapportent leur pêche au port.
+- **Glacière et glacier** : l'hiver, les fermiers scient la glace qui garde la nourriture au frais ; l'été, elle devient des glaces aux fruits.
 - **Le bonheur** dépend de la variété des repas, du logement, de la taverne, de la chapelle, des impôts… Un peuple malheureux fait grève ou s'en va.
 - Un bouton **💤 villageois inactifs** retrouve ceux qui n'ont rien à faire. On peut **démolir** un bâtiment ou **annuler** un chantier.
 - Un **bilan** à la fin de chaque année : naissances, morts, récoltes, comparés à l'année d'avant.
@@ -108,7 +112,9 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 - Sur la **Côte maritime**, le royaume rival attaque lui aussi par la mer, avec une flotte escortée.
 
 ### Diplomatie et imprévus
-- Cadeaux, tributs, trêves, échanges, **alliances**… ou guerre ouverte avec les royaumes voisins.
+- **Trois souverains** avec leur portrait animé, leur **voix** et leur caractère. Ils se souviennent de vos promesses et de vos trahisons.
+- Cadeaux, tributs, trêves, **traités de commerce**, mariages royaux, **alliances**, attaques communes… ou guerre ouverte.
+- Des **caravanes** viennent échanger à votre marché : protégez-les des bandits.
 - **Événements** : épidémies, incendies, hiver rude, marchands, fêtes, voyageurs qui demandent asile…
 - Une **chronique** raconte l'histoire de votre village.
 
@@ -171,6 +177,7 @@ Dans `%APPDATA%\Godot\app_userdata\Bâtisseurs du Royaume\saves`. Elles ne sont 
 - **Images** : graphismes originaux créés pour le jeu avec [PixelLab](https://www.pixellab.ai). Les toutes premières versions utilisaient le pack « Tiny Swords » de [Pixel Frog](https://pixelfrog-assets.itch.io/tiny-swords), dont quelques images restent dans le jeu comme images de secours.
 - **Musiques** : RandomMind ([OpenGameArt.org](https://opengameart.org)), licence CC0.
 - **Sons** : [Kenney](https://kenney.nl) (Impact Sounds, RPG Audio, Interface Sounds), ambiances d'OpenGameArt.org, licence CC0. Pluie, feu, cloche, loups et quelques autres sons sont fabriqués par le jeu lui-même.
+- **Voix** : inventées (aucune personne réelle), fabriquées avec [VoiceStudio](https://github.com/debpalash/VoiceStudio) et le modèle [OmniVoice](https://huggingface.co/k2-fsa/OmniVoice) (k2-fsa), licence CC-BY-NC 4.0 (pas d'usage commercial).
 - **Moteur** : [Godot Engine](https://godotengine.org) 4.
 
 Ce dépôt ne contient que les versions installables du jeu.
