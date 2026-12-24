@@ -1,5 +1,18 @@
 # Toutes les nouveautés
 
+## Version 0.9.7
+
+Petite version de corrections.
+
+- Messagers : le bouton « Négocier » répond de nouveau au clic. Vous avez un essai par messager pour faire baisser le prix.
+- Jeu plus fluide : la mini-carte et le brouillard demandent moins de travail à l'ordinateur, il y a donc beaucoup moins de petits à-coups.
+- Quand l'ordinateur est débordé, le temps du jeu ralentit un peu au lieu de bloquer l'image.
+
+Si votre jeu ralentissait quand vous le laissiez tourner en 0.9.5 ou avant, cette mise à jour devrait vous aider : les armées ennemies bloquées, qui alourdissaient le jeu, ont été corrigées depuis la 0.9.6.
+
+Vos parties sauvegardées continuent normalement.
+
+
 ## Version 0.9.6
 
 Les rois prennent la parole ! Des souverains avec un visage, une voix et un caractère, une diplomatie bien plus riche, et un adversaire qui suit les mêmes règles que vous.
