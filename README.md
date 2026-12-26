@@ -18,7 +18,7 @@
 
 ![Un village de l'âge du Bourg](images/village.jpg)
 
-> 🆕 **Version 0.9.7** : bouton « Négocier » réparé et jeu plus fluide. Depuis la 0.9.6 : les rois parlent (portraits animés et voix), diplomatie bien plus riche, caravanes, glacière et glacier. [Toutes les nouveautés](NOUVEAUTES.md)
+> 🆕 **Version 0.9.8** : ponts en bois et en pierre, une vraie mer autour du pays, boulets de canon et navires bardés de fer, royaumes rivaux qui récoltent et paient comme vous, taverne et bergerie plus vivantes. [Toutes les nouveautés](NOUVEAUTES.md)
 
 ---
 
@@ -28,7 +28,7 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 
 - **Un village vivant** : chaque habitant a un métier, mange, a froid, tombe malade, vieillit et fonde une famille.
 - **Quatre saisons** : on sème au printemps, on récolte à l'automne, on survit à l'hiver.
-- **Quatre âges** à traverser et **35 technologies** à découvrir.
+- **Quatre âges** à traverser et **37 technologies** à découvrir.
 - **La guerre**, sur terre et sur mer : bandits, loups, royaumes rivaux… et vos soldats, navires, tours et murailles pour vous défendre.
 - **Le roi** vous confie des missions : réussissez-les pour devenir Baron, Comte, puis Duc.
 
@@ -77,7 +77,7 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 
 ### Un village vivant
 - **19 métiers** : bûcheron, cueilleur, chasseur, pêcheur, fermier, boulanger, brasseur, berger, fendeur, carrier, mineur, guérisseur, bâtisseur…
-- **40 bâtiments**, chacun avec son allure, qui change à chaque âge. Les chantiers montent avec leurs échafaudages ; un bâtiment détruit laisse des ruines.
+- **42 bâtiments**, chacun avec son allure, qui change à chaque âge. Les chantiers montent avec leurs échafaudages ; un bâtiment détruit laisse des ruines.
 - **Routes** en terre et en pavés : on y marche plus vite.
 - **Port et bateaux de pêche** : les bateaux pêchent sur les bancs de poissons des lacs et de la rivière, puis rapportent leur pêche au port.
 - **Glacière et glacier** : l'hiver, les fermiers scient la glace qui garde la nourriture au frais ; l'été, elle devient des glaces aux fruits.
@@ -95,7 +95,7 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 - Les **titres** de Baron, Comte et Duc donnent des bonus pour toute la partie. Devenir Duc peut même être votre condition de victoire.
 
 ### Les âges et le progrès
-- **4 âges**, de la clairière au royaume, et **35 technologies** : agriculture, artisanat, armée, défense…
+- **4 âges**, de la clairière au royaume, et **37 technologies** : agriculture, artisanat, armée, défense…
 - **Marché** pour acheter et vendre, **impôts** à régler (un clic sur l'or).
 
 ### La guerre
