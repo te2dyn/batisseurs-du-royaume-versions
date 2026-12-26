@@ -1,5 +1,20 @@
 # Toutes les nouveautés
 
+## Version 0.9.9
+
+**De plus beaux bâtiments**
+- Nouvelle cathédrale, inspirée de Notre-Dame de Paris : deux tours, une rosace et une flèche.
+- L'hôpital, la chapelle, la maison en pierre, le centre-ville du 3ᵉ âge et la maison du dernier âge sont redessinés, à la vraie taille de leur emplacement.
+
+**De nouvelles icônes**
+- Tous les petits symboles du jeu sont maintenant dessinés dans le style du jeu : boutons, messages, bulles d'aide, chronique…
+
+**Confort**
+- Quand il manque de quoi former une unité, le jeu dit exactement quoi (par exemple « Il manque 200 viande »).
+
+Vos parties sauvegardées continuent normalement.
+
+
 ## Version 0.9.8
 
 **La mer et les ponts**
