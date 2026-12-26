@@ -18,7 +18,7 @@
 
 ![Un village de l'âge du Bourg](images/village.jpg)
 
-> 🆕 **Version 0.9.9** : nouvelle cathédrale inspirée de Notre-Dame de Paris, hôpital, chapelle, centre-ville et maisons redessinés, nouvelles icônes dans tout le jeu. [Toutes les nouveautés](NOUVEAUTES.md)
+> 🆕 **Version 0.9.10** : marché en deux colonnes, menus adaptés aux petits écrans, et la molette ne zoome plus sur la carte dans les menus. [Toutes les nouveautés](NOUVEAUTES.md)
 
 ---
 
