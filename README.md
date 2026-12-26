@@ -18,7 +18,7 @@
 
 ![Un village de l'âge du Bourg](images/village.jpg)
 
-> 🆕 **Version 0.9.8** : ponts en bois et en pierre, une vraie mer autour du pays, boulets de canon et navires bardés de fer, royaumes rivaux qui récoltent et paient comme vous, taverne et bergerie plus vivantes. [Toutes les nouveautés](NOUVEAUTES.md)
+> 🆕 **Version 0.9.9** : nouvelle cathédrale inspirée de Notre-Dame de Paris, hôpital, chapelle, centre-ville et maisons redessinés, nouvelles icônes dans tout le jeu. [Toutes les nouveautés](NOUVEAUTES.md)
 
 ---
 
