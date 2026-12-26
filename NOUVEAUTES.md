@@ -1,5 +1,15 @@
 # Toutes les nouveautés
 
+## Version 0.9.10
+
+**Corrections**
+- Marché : sur un écran plus petit, une partie des boutons (dont la vente de nourriture) sortait de l'écran. Il y a maintenant deux colonnes, Vendre et Acheter, qui défilent vers le bas.
+- Caserne, archerie, écurie, atelier de siège, chapelle et château : tout tient aussi sur un écran plus petit.
+- La molette ne zoome plus sur la carte quand la souris est sur un menu.
+
+Vos parties sauvegardées continuent normalement.
+
+
 ## Version 0.9.9
 
 **De plus beaux bâtiments**
