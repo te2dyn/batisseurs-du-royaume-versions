@@ -1,5 +1,34 @@
 # Toutes les nouveautés
 
+## Version 0.9.8
+
+**La mer et les ponts**
+- Ponts en bois (dès le début) et en pierre (3ᵉ âge) : cliquez sur l'eau, ou glissez d'une rive à l'autre. Les bateaux passent dessous, les ennemis peuvent les traverser.
+- Une vraie mer entoure le pays : ports, pêche et navigation jusqu'au bord de la carte (nouvelles parties seulement).
+
+**Les navires**
+- Boulets de canon (au port, 3ᵉ âge) : bien plus de dégâts, surtout contre les bâtiments.
+- Coques renforcées (au port, dernier âge) : tous vos navires sont plus solides. Le navire de guerre et le transport changent d'allure, bardés de fer.
+- Réparation au port contre du bois : clic droit sur le port avec un navire abîmé.
+- La barre de vie des bateaux s'affiche quand ils sont abîmés.
+
+**Les royaumes rivaux**
+- Ils vivent de leur travail : leurs paysans récoltent, et ils paient leurs bâtiments, leurs soldats et leurs technologies aux mêmes prix que vous.
+- Une couleur par royaume : rouge, jaune ou vert.
+
+**Le village**
+- Taverne : un tavernier va chercher les tonneaux à la brasserie et sert la bière. Sans tavernier, plus de bière servie.
+- Bergerie : les moutons se promènent dans l'enclos, la laine s'entasse, et vous pouvez abattre un mouton pour sa viande.
+- Le glacier va chercher sa glace à la glacière : l'échoppe se construit n'importe où.
+- Les souches des arbres coupés disparaissent au bout d'une saison.
+
+**Confort**
+- Pause automatique quand vous vous absentez (à désactiver dans les Options si vous préférez).
+- Un clic droit sur une route envoie vos villageois au bon endroit.
+
+Vos parties sauvegardées continuent normalement.
+
+
 ## Version 0.9.7
 
 Petite version de corrections.
