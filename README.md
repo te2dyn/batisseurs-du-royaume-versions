@@ -18,7 +18,7 @@
 
 ![Un village de l'âge du Bourg](images/village.jpg)
 
-> 🆕 **Version 0.9.10** : marché en deux colonnes, menus adaptés aux petits écrans, et la molette ne zoome plus sur la carte dans les menus. [Toutes les nouveautés](NOUVEAUTES.md)
+> 🆕 **Version 0.9.11** : vos bûcherons abattent d'un coup un arbre qui gêne, les portes se verrouillent, le marché vend par lots, et neuf bâtiments changent d'allure au 3ᵉ âge. [Toutes les nouveautés](NOUVEAUTES.md)
 
 ---
 
@@ -28,7 +28,7 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 
 - **Un village vivant** : chaque habitant a un métier, mange, a froid, tombe malade, vieillit et fonde une famille.
 - **Quatre saisons** : on sème au printemps, on récolte à l'automne, on survit à l'hiver.
-- **Quatre âges** à traverser et **37 technologies** à découvrir.
+- **Quatre âges** à traverser et **38 technologies** à découvrir.
 - **La guerre**, sur terre et sur mer : bandits, loups, royaumes rivaux… et vos soldats, navires, tours et murailles pour vous défendre.
 - **Le roi** vous confie des missions : réussissez-les pour devenir Baron, Comte, puis Duc.
 
@@ -95,7 +95,7 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 - Les **titres** de Baron, Comte et Duc donnent des bonus pour toute la partie. Devenir Duc peut même être votre condition de victoire.
 
 ### Les âges et le progrès
-- **4 âges**, de la clairière au royaume, et **37 technologies** : agriculture, artisanat, armée, défense…
+- **4 âges**, de la clairière au royaume, et **38 technologies** : agriculture, artisanat, armée, défense…
 - **Marché** pour acheter et vendre, **impôts** à régler (un clic sur l'or).
 
 ### La guerre
@@ -103,7 +103,7 @@ Inspiré des grands jeux de gestion comme *Banished* (la survie du village, les 
 - **Moines** : ils soignent vos soldats et convertissent les ennemis.
 - **Château** (dernier âge) : très solide, il tire et forme le **Templier**, chevalier-moine à cheval qui soigne les soldats autour de lui.
 - **Tours garnies** : jusqu'à 5 archers s'abritent dans chaque tour, qui tire une flèche de plus par archer.
-- **Tours, murailles, palissades et portes**, alarme pour abriter les villageois, bâtiments qui brûlent et qu'il faut réparer.
+- **Tours, murailles, palissades et portes** (que l'on peut verrouiller), alarme pour abriter les villageois, bâtiments qui brûlent et qu'il faut réparer.
 - **Repaires de bandits**, meutes de loups l'hiver, **royaumes rivaux** qui grandissent et envoient leurs armées.
 
 ### La mer et les navires
