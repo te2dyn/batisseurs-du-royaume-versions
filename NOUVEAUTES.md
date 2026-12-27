@@ -1,5 +1,16 @@
 # Toutes les nouveautés
 
+## Version 0.9.12
+
+**Nouveau**
+- Signes de combat : des épées s'affichent là où l'on se bat, sur l'écran de jeu et sur la mini-carte. Fond rouge : on vous attaque ; fond orange : c'est vous qui attaquez.
+- Si le combat est hors de l'écran, le signe se met au bord avec une flèche. Cliquez dessus pour y aller.
+- Un cor de guerre sonne quand une attaque contre vous commence.
+- Quand vous battez un royaume (château détruit et plus un seul soldat), son souverain reconnaît sa défaite à voix haute.
+
+Vos parties sauvegardées continuent normalement.
+
+
 ## Version 0.9.11
 
 **Nouveau**
