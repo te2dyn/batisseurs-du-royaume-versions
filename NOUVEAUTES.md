@@ -1,5 +1,20 @@
 # Toutes les nouveautés
 
+## Version 0.9.11
+
+**Nouveau**
+- Abattage : un progrès à rechercher à la cabane du bûcheron, dès le premier âge. Vos bûcherons peuvent ensuite abattre d'un seul coup un arbre qui gêne (sans récolter le bois), avec le bouton « Abattre un arbre ». Glissez la souris pour en marquer plusieurs.
+- Portes : on peut les verrouiller, plus personne ne passe. Un cadenas s'affiche sur la porte.
+- Marché : vendez et achetez par lots, × 1, × 2 ou × 5.
+
+**Bâtiments redessinés**
+- À partir du 3e âge (Bourg), les cabanes du bûcheron, des mineurs, du chasseur, du pêcheur, de l'herboriste et du fendeur, le grenier, l'entrepôt et l'archerie changent d'allure.
+- Bergerie, marché et boulangerie sont plus grands, à la taille de leur emplacement.
+- La caserne est mieux centrée. L'archerie occupe maintenant 3 × 3 cases ; celles déjà construites dans vos parties ne changent pas de place.
+
+Vos parties sauvegardées continuent normalement.
+
+
 ## Version 0.9.10
 
 **Corrections**
