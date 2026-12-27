@@ -18,7 +18,7 @@
 
 ![Un village de l'âge du Bourg](images/village.jpg)
 
-> 🆕 **Version 0.9.11** : vos bûcherons abattent d'un coup un arbre qui gêne, les portes se verrouillent, le marché vend par lots, et neuf bâtiments changent d'allure au 3ᵉ âge. [Toutes les nouveautés](NOUVEAUTES.md)
+> 🆕 **Version 0.9.12** : des épées montrent où l'on se bat, sur l'écran et la mini-carte, un cor de guerre sonne quand on vous attaque, et le souverain que vous battez reconnaît sa défaite à voix haute. [Toutes les nouveautés](NOUVEAUTES.md)
 
 ---
 
